@@ -70,6 +70,7 @@ We find that models act well when they are given the right evidence, yet **they 
   - The scene the simulator builds the episode from, including the hidden properties the model never sees
 
 You can download the dataset from [Hugging Face](https://huggingface.co/datasets/Kyunnilee/APRO).
+We release the model predictions of the paper in [`paper_outputs/`](https://huggingface.co/datasets/Kyunnilee/APRO/tree/main/paper_outputs).
 
 ---
 
