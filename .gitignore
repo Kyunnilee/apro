@@ -1,0 +1,5 @@
+apro_data
+outputs/
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
