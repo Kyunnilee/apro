@@ -14,7 +14,7 @@
       <img src="https://img.shields.io/badge/Blog-APRO-blue" alt="Blog" />
     </a>
     &nbsp;
-    <a href="https://arxiv.org/abs/XXXX.XXXXX">
+    <a href="https://arxiv.org/abs/2612.03204">
       <img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="arXiv" />
     </a>
   </p>
